@@ -144,7 +144,7 @@ Only if you let it. API keys and connected apps carry scopes such as <code>posts
 
 ## Who builds it
 
-I'm <a href="https://alexand.ro"><img src="https://alexand.ro/assets/images/alexandro.jpg" width="20" height="20" align="top" alt="" /> Alexandro</a>, and I build PublishQ. I use it every day to publish my own videos and posts, so if something breaks, my content stops going out too.
+I'm <a href="https://alexand.ro"><img src="https://alexand.ro/assets/images/alexandro.jpg" width="20" height="20" align="top" alt="" /> Alexandro</a>. I left my software engineer job at [Amazon](https://alexand.ro/2019/01/the-tipping-point/) to build tools I need myself, and PublishQ is one of them. I use it every day to publish my own videos and posts, so if something breaks, my content stops going out too.
 
 ## Support
 
